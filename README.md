@@ -8,4 +8,6 @@
     <img src="https://komarev.com/ghpvc/?username=semoizm&color=0B0B0B"/>
 </div>
 
-[![Discord Durum Kartı](https://api.kodduck.com/card/1027301058747310161?style=2)](https://api.kodduck.com)
+<div align="center">
+  <img src="https://api.kodduck.com/card/1027301058747310161?style=2" alt="semoizm Discord Card" />
+</div>
