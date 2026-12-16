@@ -9,5 +9,5 @@
 </div>
 
 <div align="center">
-  <img src="https://api.kodduck.com/card/1027301058747310161?style=2" alt="semoizm Discord Card" />
+  <img src="https://api.kodduck.com/card/1027301058747310161?style=1" alt="semoizm Discord Card" />
 </div>
